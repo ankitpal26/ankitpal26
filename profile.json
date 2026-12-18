@@ -1,0 +1,44 @@
+{
+  "username": "ankitpal26",
+  "name": "Ankit Pal",
+  "accent": "#d7ff3c",
+  "roles": ["Java Backend Developer", "Spring Boot", "Microservices"],
+  "chips": ["@ankitpal26", "Bengaluru, India"],
+  "headlines": [
+    "I build REST APIs with Java and Spring Boot.",
+    "I connect backend services to cloud APIs.",
+    "I explore how AI agents can help with everyday tasks."
+  ],
+  "about": "I build Java services that move data between applications. My work includes file uploads to AWS S3, integrations with Microsoft Graph and SAP SuccessFactors, and batch processing. I use Hibernate with PostgreSQL and MySQL.",
+  "now": "Exploring system design and building AI agents with Java.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Ankit Pal",
+      "url": "https://www.linkedin.com/in/ankit-pal-0004101b7/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub repositories",
+      "handle": "@ankitpal26",
+      "url": "https://github.com/ankitpal26?tab=repositories"
+    }
+  ],
+  "work_subtitle": "Java and Spring Boot projects",
+  "projects": [
+    {
+      "repo": "job-agent",
+      "description": "Finds Java roles and drafts applications for review before sending.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Microservices",
+      "description": "Shows how to structure a Spring Boot microservice with Spring Data and MySQL.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": []
+}
