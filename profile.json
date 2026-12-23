@@ -2,15 +2,22 @@
   "username": "ankitpal26",
   "name": "Ankit Pal",
   "accent": "#d7ff3c",
-  "roles": ["Java Backend Developer", "Spring Boot", "Microservices"],
-  "chips": ["@ankitpal26", "Bengaluru, India"],
-  "headlines": [
-    "I build REST APIs with Java and Spring Boot.",
-    "I connect backend services to cloud APIs.",
-    "I explore how AI agents can help with everyday tasks."
+  "roles": [
+    "Java Backend Developer",
+    "Spring Boot",
+    "APIs & Microservices"
   ],
-  "about": "I build Java services that move data between applications. My work includes file uploads to AWS S3, integrations with Microsoft Graph and SAP SuccessFactors, and batch processing. I use Hibernate with PostgreSQL and MySQL.",
-  "now": "Exploring system design and building AI agents with Java.",
+  "chips": [
+    "@ankitpal26",
+    "Bengaluru, India"
+  ],
+  "headlines": [
+    "Reliable APIs. Scalable services. Clean code.",
+    "Java, Spring Boot and data integrations.",
+    "Exploring event-driven systems and AI."
+  ],
+  "about": "Java backend developer with 2+ years of full-time experience building Spring Boot APIs, optimizing SQL, and integrating systems through AWS S3, Microsoft Graph and SAP SuccessFactors. My focus is reliable data flows, clean API design and maintainable services.",
+  "now": "Deepening system design, caching and Java AI integrations.",
   "links": [
     {
       "kind": "linkedin",
@@ -25,20 +32,32 @@
       "url": "https://github.com/ankitpal26?tab=repositories"
     }
   ],
-  "work_subtitle": "Java and Spring Boot projects",
+  "work_subtitle": "Spring Boot projects and backend demos",
   "projects": [
     {
-      "repo": "job-agent",
-      "description": "Finds Java roles and drafts applications for review before sending.",
+      "repo": "Microservices",
+      "description": "Spring Boot microservice sample with REST APIs, Spring Data and MySQL.",
       "language": "Java",
       "language_color": "#b07219"
     },
     {
-      "repo": "Microservices",
-      "description": "Shows how to structure a Spring Boot microservice with Spring Data and MySQL.",
+      "repo": "redis_cache",
+      "description": "Spring Boot CRUD API with Redis TTL, cache invalidation and database fallback.",
       "language": "Java",
       "language_color": "#b07219"
     }
   ],
-  "tools": []
+  "tools": [
+    "java",
+    "spring",
+    "postgres",
+    "mysql",
+    "redis",
+    "docker",
+    "maven",
+    "git",
+    "github",
+    "aws",
+    "postman"
+  ]
 }

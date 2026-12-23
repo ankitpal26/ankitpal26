@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Ankit Pal. Java Backend Developer / Spring Boot / Microservices.">
+  <img src="assets/hero.svg" width="100%" alt="Ankit Pal. Java Backend Developer / Spring Boot / APIs &amp; Microservices.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build REST APIs with Java and Spring Boot. I connect backend services to cloud APIs. I explore how AI agents can help with everyday tasks. I build Java services that move data between applications. My work includes file uploads to AWS S3, integrations with Microsoft Graph and SAP SuccessFactors, and batch processing. I use Hibernate with PostgreSQL and MySQL. Right now: Exploring system design and building AI agents with Java.">
+  <img src="assets/about.svg" width="100%" alt="Reliable APIs. Scalable services. Clean code. Java, Spring Boot and data integrations. Exploring event-driven systems and AI. Java backend developer with 2+ years of full-time experience building Spring Boot APIs, optimizing SQL, and integrating systems through AWS S3, Microsoft Graph and SAP SuccessFactors. My focus is reliable data flows, clean API design and maintainable services. Right now: Deepening system design, caching and Java AI integrations.">
 </p>
 
 <p align="center">
@@ -16,8 +16,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ankitpal26/job-agent"><img src="assets/project-1.svg" width="49%" alt="job-agent: Finds Java roles and drafts applications for review before sending."></a>
-  <a href="https://github.com/ankitpal26/Microservices"><img src="assets/project-2.svg" width="49%" alt="Microservices: Shows how to structure a Spring Boot microservice with Spring Data and MySQL."></a>
+  <a href="https://github.com/ankitpal26/Microservices"><img src="assets/project-1.svg" width="49%" alt="Microservices: Spring Boot microservice sample with REST APIs, Spring Data and MySQL."></a>
+  <a href="https://github.com/ankitpal26/redis_cache"><img src="assets/project-2.svg" width="49%" alt="redis_cache: Spring Boot CRUD API with Redis TTL, cache invalidation and database fallback."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, postgres, mysql, redis, docker, maven, git, github, aws, postman">
 </p>
 
 <p align="center">
